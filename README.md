@@ -1,254 +1,285 @@
-<picture>
-  <img
-    width="100%"
-    alt="Ved Chaudhary, GenAI Engineer"
-    src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Ved%20Chaudhary&fontSize=55&fontFamily=Space%20Grotesk&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=GenAI%20Engineer&descSize=20&descAlignY=58&color=0:0F172A,50:312E81,100:7C3AED">
-</picture>
 
-<p align="center">
-  <a href="https://github.com/vedchaudhary2005">
-    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=20&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&repeat=true&width=500&lines=GenAI+Engineer;RAG+Developer;Agentic+AI+Developer;LangGraph+%26+LiteLLM;LLM+Application+Developer;AI+%26+Backend+Developer" alt="GenAI Engineer · RAG Developer · Agentic AI Developer" />
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ved-chaudhary-179343352/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="mailto:vedchaudhary162005@gmail.com">
-    <img src="https://img.shields.io/badge/Email-7C3AED?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/vedchaudhary2005?tab=followers">
-    <img src="https://img.shields.io/github/followers/vedchaudhary2005?style=flat-square&logo=github&label=followers&color=7C3AED" alt="GitHub followers"/>
-  </a>
-</p>
+# Hey, I'm Ved Chaudhary 👋
 
-<p align="center">
-  <sub>
-    Building practical AI applications · RAG · Agentic AI · LiteLLM · Google ADK
-  </sub>
-</p>
+### GenAI Developer | Agentic AI | RAG | Google ADK | LangGraph | Python
+
+Building AI-powered applications, intelligent agents, and backend systems.
+
+[![GitHub](https://img.shields.io/badge/GitHub- vedchaudhary2005-181717?style=for-the-badge&logo=github)](https://github.com/vedchaudhary2005)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ved-chaudhary-179343352/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=for-the-badge&logo=google-chrome&logoColor=white)](https://vedportfolioo.netlify.app)
+
+</div>
 
 ---
 
-# 🧠 About
+## 👨‍💻 About Me
 
-I build practical **Generative AI applications** that connect LLMs with real-world data, tools, APIs, and backend systems.
+I'm a BCA graduate passionate about **Generative AI, Agentic AI, and Backend Development**.
 
-My current focus is on **RAG pipelines, agentic AI workflows, LangChain, LangGraph, LiteLLM integration, Google ADK, embeddings, vector databases, and AI-powered backend applications** using Python and FastAPI.
+I enjoy building practical AI applications that combine LLMs, tools, memory, retrieval systems, and multi-agent workflows.
 
-| Focus area | Working with |
-|:-----------|:-------------|
-| **Generative AI** | `LLMs` `Gemini` `Groq` `LiteLLM` `Google ADK` `Prompt Engineering` |
-| **RAG & Retrieval** | `LangChain` `Embeddings` `Qdrant` `ChromaDB` `LiteLLM Proxy` |
-| **Agentic AI** | `LangGraph` `Tool Calling` `Conditional Workflows` `Multi-Agent Systems` |
-| **AI Backend** | `Python` `FastAPI` `REST APIs` `Streaming` |
-| **Databases** | `MongoDB` `MySQL` `SQL` |
-| **Web Development** | `React` `Node.js` `Express.js` `Tailwind CSS` |
+Currently, I'm focusing on:
 
----
+- 🤖 Building intelligent AI agents using **Google ADK and LangGraph**.
+- 🧠 Developing **RAG pipelines** with vector databases and LLMs.
+- 🐍 Strengthening Python, FastAPI, SQL, and backend engineering.
+- 🔧 Exploring MCP, tool calling, agent orchestration, and AI automation.
+- 🌍 Contributing to open-source AI projects and developer communities.
 
-## 🚀 Currently Building
-
-AI-powered applications around:
-
-- **Retrieval-Augmented Generation (RAG)** with multi-model routing via **LiteLLM**
-- **Agentic AI workflows** and multi-agent coordination using **Google ADK** & LangGraph
-- **LLM tool calling** and unified API gateways
-- **Conversational AI** with persistent state management
-- **Vector search and semantic embeddings**
-- **AI-powered scalable backend APIs**
+My goal is to build reliable, secure, and useful AI systems that solve real-world problems.
 
 ---
 
-## 🔬 Exploring
+## 🚀 Featured Projects
 
-Where I'm currently going deeper:
+### 1. Ops Insight Agent
 
-| Area | Focus |
-|:-----|:------|
-| **RAG** | Retrieval quality, advanced chunking, hybrid search, and multi-provider model switching via **LiteLLM** |
-| **Agentic AI** | State graphs, nodes, edges, routing, tool execution, and **Google ADK** patterns |
-| **LLM Applications** | Advanced prompt engineering, context management, streaming, and reliable response generation |
-| **AI Backend** | FastAPI, asynchronous processing, streaming responses, and scalable API architecture |
-| **Vector Databases** | Qdrant, ChromaDB, and high-performance semantic retrieval |
+**Multi-Agent Business Intelligence & Analytics System**
 
----
+An AI-powered analytics system designed to answer business questions using structured database information.
 
-# ⭐ Featured Work
+- Built using Google Agent Development Kit (ADK).
+- Multi-agent architecture for analysis and verification.
+- SQL generation and execution workflow.
+- SQL safety checks and read-only query validation.
+- Analyst-style business insights and reports.
+- SQLite database using the Chinook dataset.
+- Evaluation and testing for reliable responses.
 
-### 📄 RAG-PDF
+**Tech Stack:** Python, Google ADK, SQLite, SQL, Multi-Agent Systems
 
-**Retrieval-Augmented PDF Assistant**
-
-AI-powered document question-answering application that processes uploaded PDFs, retrieves relevant document context, and generates grounded responses using Gemini.
-
-**Pipeline**
-
-`PDF → Text Extraction → Chunking → Embeddings → Qdrant → Retrieval → LiteLLM / LLM`
-
-**Stack**
-
-`Python` `FastAPI` `LangChain` `RAG` `LiteLLM` `Gemini` `Qdrant` `React`
-
-🔗 **Live:** https://ragpdfgen.vercel.app/  
-🔗 **Repository:** https://github.com/vedchaudhary2005/RAG-PDF
+[Repository](https://github.com/vedchaudhary2005/Ops-Insight-Agent)
 
 ---
 
-### 🤖 LangGraph ChatBot
+### 2. Google ADK DevAgent
 
-**Agentic AI Assistant**
+**AI-Powered Multi-Agent Coding Assistant**
 
-Conversational AI application built using LangGraph and **LiteLLM** gateway integration to manage state, multi-provider model calls, conditional workflows, and external web search.
+A developer assistant built with Google ADK that uses multiple agents to generate, review, and improve code.
 
-**Pipeline**
+- Writer and Reviewer agent architecture.
+- LoopAgent-based iterative code improvement.
+- MCP tools for developer operations.
+- Local file reading and code execution tools.
+- MongoDB-based persistent memory.
+- Google OAuth authentication.
+- Groq and LiteLLM model integration.
+- Security-focused file access and execution controls.
 
-`User → LangGraph → LiteLLM Proxy → LLM → Tool Decision → Search / Response → Streaming`
+**Tech Stack:** Python, Google ADK, Groq, LiteLLM, MCP, MongoDB, OAuth
 
-**Stack**
-
-`Python` `FastAPI` `LangGraph` `LangChain` `LiteLLM` `Google ADK` `Gemini` `Tavily` `MongoDB`
-
-**Key Features**
-
-- Stateful multi-step conversations
-- Conditional graph routing & agent orchestration
-- Unified third-party LLM integration using **LiteLLM**
-- Dynamic tool calling & web search integration
-- Persistent conversation history
-
-🔗 **Live:** https://langgraphai.vercel.app/  
-🔗 **Repository:** https://github.com/vedchaudhary2005/LangGraph-ChatBot
+[Repository](https://github.com/vedchaudhary2005/GoogleAdk-DevAgent)  
+[Live Demo](https://googleadkdevagent.vercel.app)
 
 ---
 
-### 💬 Real-Time Chat Application
+### 3. LangGraph AI Chatbot
 
-Full-stack real-time communication platform supporting authentication, messaging, friend requests and one-to-one video calling.
+**Conversational AI Application with LangGraph**
 
-**Stack**
+An AI chatbot demonstrating graph-based workflow orchestration and conversational memory.
 
-`React` `Node.js` `Express.js` `MongoDB` `GetStream.io` `JWT`
+- LangGraph-powered conversational workflow.
+- FastAPI backend.
+- Streaming responses.
+- MongoDB integration.
+- Tavily web search integration.
+- Clerk authentication.
 
-🔗 **Live:** https://chatapp-225s.onrender.com/  
-🔗 **Repository:** https://github.com/vedchaudhary2005/Realtime-ChatApp
+**Tech Stack:** Python, LangGraph, FastAPI, MongoDB, Tavily, Clerk
 
----
-
-### 🤖 Gemini AI Assistant
-
-AI-powered conversational assistant integrating Google's Gemini API and multi-model support with a web-based interface and voice interaction features.
-
-**Stack**
-
-`React` `Node.js` `Express.js` `MongoDB` `Gemini API` `LiteLLM` `Google ADK`
-
-🔗 **Live:** https://geminiipro.vercel.app/signin  
-🔗 **Repository:** https://github.com/vedchaudhary2005/Gemini
+[Repository](https://github.com/vedchaudhary2005/LangGraph-ChatBot)  
+[Live Demo](https://langgraphai.vercel.app/)
 
 ---
 
-# 💻 Tech Stack
+### 4. Text-to-SQL with LangGraph
 
-## 🤖 AI / GenAI
+**Natural Language to SQL Query System**
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
-![LiteLLM](https://img.shields.io/badge/LiteLLM-FF4500?style=for-the-badge)
-![Google ADK](https://img.shields.io/badge/Google_ADK-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)
-![AI Agents](https://img.shields.io/badge/AI_Agents-8A2BE2?style=for-the-badge)
+An AI-powered application that translates natural-language questions into SQL queries and helps users interact with structured databases.
 
-## 🐍 Languages
+- Natural-language-to-SQL workflow.
+- LangGraph-based orchestration.
+- Database interaction.
+- LLM-powered query generation and analysis.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+**Tech Stack:** Python, LangGraph, SQL, LLMs
 
-## ⚙️ Backend & APIs
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![ExpressJS](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
-
-## 💻 Frontend
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
-
-## 🗄️ Databases & Vector Databases
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-D32F2F?style=for-the-badge)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge)
-
-## 🔐 Authentication & Tools
-
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-## 🚀 Deployment
-
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
+[Repository](https://github.com/vedchaudhary2005/Text-to-SQL-LangGraph)
 
 ---
 
-# 📊 GitHub Stats
+### 5. LangChain RAG
 
-![](https://github-readme-stats.vercel.app/api?username=vedchaudhary2005&theme=radical&hide_border=false&include_all_commits=true&count_private=true)
+**Document-Based Retrieval Augmented Generation**
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=vedchaudhary2005&theme=radical&hide_border=false)
+A PDF question-answering system that retrieves relevant document information and generates context-aware responses.
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=vedchaudhary2005&theme=radical&hide_border=false&layout=compact)
+- PDF document ingestion.
+- Text extraction and chunking.
+- Gemini embedding generation.
+- Vector storage and similarity search.
+- Retrieval-based question answering.
+- FastAPI backend.
+
+**Tech Stack:** Python, FastAPI, LangChain, Gemini Embeddings, Qdrant
+
+[Repository](https://github.com/vedchaudhary2005/LangChain-RAG)
 
 ---
 
-# 🎓 Education
+### 6. RAG PDF Application
+
+**PDF Knowledge Retrieval Application**
+
+An application that allows users to upload PDF documents and ask questions based on their content.
+
+- PDF upload and text extraction.
+- Document chunking and embedding generation.
+- Qdrant vector database integration.
+- Gemini API integration.
+- MongoDB conversation storage.
+- Backend API development.
+
+**Tech Stack:** Node.js, Express.js, MongoDB, Qdrant, Gemini API, RAG
+
+[Repository](https://github.com/vedchaudhary2005/RAG-PDF)
+
+---
+
+### 7. Grounded Checker
+
+**Grounded Response Verification**
+
+An AI-focused project exploring grounded response verification and checking whether generated answers are supported by available context.
+
+**Tech Stack:** Python, Generative AI, LLMs
+
+[Repository](https://github.com/vedchaudhary2005/Grounded-Checker)
+
+---
+
+## 🌍 Open Source Contributions
+
+### Google ADK Python Community
+
+Working with the Google ADK Python Community repository and exploring improvements to the developer ecosystem.
+
+**SeenRelay Ambient Measurement Plugin**
+
+Worked on an optional ambient measurement plugin for repeated read-only tool calls.
+
+- Plugin implementation and integration.
+- Preflight checks.
+- Edge-case handling.
+- Targeted test coverage.
+
+**Local test result:** 49 tests passed across the three targeted test files.
+
+[Community Repository](https://github.com/google/adk-python-community)  
+[Related Issue #183](https://github.com/google/adk-python-community/issues/183)
+
+*Contribution status should be checked on the upstream repository before treating it as merged.*
+
+---
+
+## 🛠️ Technical Skills
+
+### Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+
+### Generative AI & Agentic AI
+![Google ADK](https://img.shields.io/badge/Google_ADK-4285F4?style=flat&logo=google&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat)
+![RAG](https://img.shields.io/badge/RAG-8A2BE2?style=flat)
+![MCP](https://img.shields.io/badge/MCP-6A5ACD?style=flat)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=flat)
+
+### Backend & Frameworks
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+
+### Databases & Tools
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+
+---
+
+## 📚 Learning Journey
+
+Some of my repositories reflect my hands-on learning and experimentation:
+
+| Area | Repository |
+|---|---|
+| Google Agent Development Kit | [Google-Adk](https://github.com/vedchaudhary2005/Google-Adk) |
+| Python Practice | [learning-Python](https://github.com/vedchaudhary2005/learning-Python) |
+| LangChain & RAG | [LangChain-RAG](https://github.com/vedchaudhary2005/LangChain-RAG) |
+| LangGraph | [LangGraph-ChatBot](https://github.com/vedchaudhary2005/LangGraph-ChatBot) |
+| Text-to-SQL | [Text-to-SQL-LangGraph](https://github.com/vedchaudhary2005/Text-to-SQL-LangGraph) |
+| React | [Bg-Changer-Using-React](https://github.com/vedchaudhary2005/Bg-Changer-Using-React) |
+| Tailwind CSS | [Tailwind-practice-page](https://github.com/vedchaudhary2005/Tailwind-practice-page) |
+| JavaScript | [Todo-List](https://github.com/vedchaudhary2005/Todo-List) |
+
+---
+
+## 🎓 Education
 
 **Bachelor of Computer Applications (BCA)**  
-Allahabad State University · 2023–2026
-
-**CGPA:** 7.275 / 10 · **72.75% · First Division**
+2023 – 2026
 
 ---
 
-# 📫 Connect With Me
+## 📊 GitHub Statistics
 
-<p align="center">
+<div align="center">
 
-<a href="https://www.linkedin.com/in/ved-chaudhary-179343352/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=vedchaudhary2005&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-<a href="https://veddportfolio.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-000000.svg?style=for-the-badge&logo=firefox&logoColor=white"/>
-</a>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedchaudhary2005&layout=compact&theme=tokyonight&hide_border=true" />
 
-<a href="mailto:vedchaudhary162005@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836.svg?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=vedchaudhary2005&theme=tokyonight&hide_border=true" />
 
-</p>
+</div>
 
-<p align="center">
-  <b>Building practical AI applications with LLMs, RAG, Agentic AI & LiteLLM.</b>
-</p>
+---
+
+## 🎯 Current Focus
+
+- Building production-oriented AI agents with Google ADK.
+- Learning advanced LangGraph workflows and agent orchestration.
+- Improving RAG accuracy and retrieval quality.
+- Exploring MCP integrations and AI developer tools.
+- Contributing to open-source AI ecosystems.
+- Strengthening Python backend engineering and system design.
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, AI engineers, and open-source contributors.
+
+- **GitHub:** https://github.com/vedchaudhary2005
+- **LinkedIn:** https://www.linkedin.com/in/ved-chaudhary-179343352/
+- **Portfolio:** https://vedportfolioo.netlify.app
+
+<div align="center">
+
+### Thanks for visiting my profile! ⭐
+
+![Profile Views](https://komarev.com/ghpvc/?username=vedchaudhary2005&color=blueviolet&style=flat)
+
+</div>
